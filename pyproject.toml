@@ -1,0 +1,22 @@
+[project]
+name = "pandas_tutorial"
+version = "0.1.0"
+description = """A Pandas tutorial to give an introduction to Pandas to
+people who have never used it before"""
+readme = "README.md"
+authors = [
+    { name = "Anders Bogsnes", email = "andersbogsnes@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx2>=2.18.4",
+    "jupyterlab>=4.7.0",
+    "lxml>=6.2.1",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.1.10",
+    "statsmodels>=0.15.0",
+]
